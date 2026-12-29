@@ -2,9 +2,9 @@
 
 常醒是一款中文macOS菜单栏工具。下载大文件、导出视频或运行脚本时，可以让Mac保持唤醒，等设定时间结束后再按系统设置休眠。
 
-**[下载常醒1.1.1（DMG）](https://github.com/Jeff-xh/ChangXing/releases/download/v1.1.1/ChangXing-1.1.1-macOS-arm64.dmg)** · [下载ZIP版](https://github.com/Jeff-xh/ChangXing/releases/download/v1.1.1/ChangXing-1.1.1-macOS-arm64.zip) · [版本说明和校验文件](https://github.com/Jeff-xh/ChangXing/releases/tag/v1.1.1)
+**[下载常醒1.2（DMG）](https://github.com/Jeff-xh/ChangXing/releases/download/v1.2/ChangXing-1.2-macOS-arm64.dmg)** · [下载ZIP版](https://github.com/Jeff-xh/ChangXing/releases/download/v1.2/ChangXing-1.2-macOS-arm64.zip) · [版本说明和校验文件](https://github.com/Jeff-xh/ChangXing/releases/tag/v1.2)
 
-适用于搭载Apple芯片、运行macOS 13或更高版本的Mac。两种安装包任选一个即可。应用采用本地签名，尚未通过Apple公证。首次安装或从旧版升级，请先阅读[使用说明](使用说明.md)。
+适用于搭载Apple芯片、运行macOS 13或更高版本的Mac。打开DMG或解压ZIP，将`常醒.app`拖入**应用程序**文件夹。更新前请先阅读[使用说明](使用说明.md)。
 
 接通电源，打开常醒，选择**持续时间**，点击**开始保持唤醒**。关闭面板后，常醒会继续运行。点击菜单栏的太阳图标可以再次打开面板。
 
@@ -12,6 +12,15 @@
   <img src="docs/images/awake.png" width="305" alt="浅色控制面板，常醒正在保持唤醒，右侧可以手动黑屏">
   <img src="docs/images/countdown.png" width="305" alt="深色控制面板，黑屏倒计时还剩4秒，可点击取消">
 </p>
+
+## 首次双击打不开怎么办？
+
+常醒采用本地签名，未使用Apple的Developer ID证书签名，也未经Apple公证。如果首次双击时macOS提示无法验证开发者，请先确认安装包来自本项目的GitHub发布页，并且你信任该应用。
+
+- 在**macOS 13或14**上，打开Finder（访达），进入**应用程序**，找到`常醒.app`。右键点击应用图标，选择**打开**，再在弹窗中点击**打开**。也可以按住`Control`键点按图标来显示右键菜单。
+- 在**macOS 15及以上版本**上，双击受阻后，前往**系统设置** → **隐私与安全性**，找到常醒的安全提示，点击**仍要打开**，按提示确认。部分系统将这一栏称为**隐私与安全**。
+
+如果系统提示应用已损坏或含有恶意软件，请停止安装。[查看Apple的安全说明](https://support.apple.com/zh-cn/102445)
 
 ## 保持唤醒
 
