@@ -1,0 +1,22 @@
+# Local build products
+/.build/
+/dist/
+*.app/
+*.dSYM/
+*.zip
+
+# Finder and editor state
+.DS_Store
+._*
+xcuserdata/
+*.xcuserstate
+.idea/
+.vscode/
+
+# Local signing and configuration
+.env
+.env.*
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
